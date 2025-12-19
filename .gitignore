@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# macOS
+.DS_Store
+
+# env file
+.env
+private_key.json
+token_info.json
