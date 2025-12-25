@@ -5,6 +5,10 @@
 LINE Botがユーザーからのメッセージを受け取り、おうむ返しするプログラム。
 """
 
+__author__ = "Uchiyama Shotaro"
+__version__ = "1.0.0"
+__date__ = "2025-12-19"
+
 import os
 import json
 from flask import Flask, request, abort
